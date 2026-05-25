@@ -1,0 +1,21 @@
+product_id,product_category_name,product_name_lenght,product_description_lenght,product_photos_qty,product_weight_kg
+P001,bed_bath_table ,45,120,3,0.5
+P002,electronics ,67,250,5,1.2
+P003, health_beauty,89,180,4,0.3
+P004,sports_leisure ,34,90,2,2.5
+P005,home_furnishings,56,140,3,5.0
+P006,toys,23,75,2,0.8
+P007,fashion ,,,1,0.2
+P008,electronics,78,220,6,3.1
+P009,bed_bath_table,45,NULL,3,1.0
+P010,garden_tools ,67,NULL,2,2.2
+P011, sports_leisure,44,110,3,1.5
+P012,health_beauty ,56,150,4,0.4
+P013,electronics ,89,200,5,2.0
+P014,furniture,NULL,300,4,10.0
+P015,toys ,34,85,2,0.6
+P016,fashion,NULL,95,3,0.1
+P017,home_furnishings ,78,160,3,4.5
+P018,garden_tools,45,120,2,1.8
+P019,sports_leisure ,56,130,3,2.0
+P020,bed_bath_table ,67,180,5,0.9

@@ -1,0 +1,16 @@
+review_id,order_id,review_score,review_comment_title,review_comment_message,review_creation_date,review_answer_timestamp
+R001,1,5,Great product,Excellent quality and fast delivery,2023-01-21 10:30:00,2023-01-21 12:00:00
+R002,1,4,Good but slow,Product is good but delivery took longer,2023-01-22 14:00:00,2023-01-22 15:30:00
+R003,2,5,Perfect,Loved it,2023-01-23 09:00:00,2023-01-23 10:00:00
+R004,3,,,No comment provided,,2023-01-26 11:00:00
+R005,4,3,Average product,Not as expected,2023-01-25 16:30:00,2023-01-25 17:00:00
+R006,4,3,Not satisfied,,2023-01-25 16:31:00,2023-01-25 17:05:00
+R007,6,5,Amazing,Very happy with purchase,2023-01-27 13:00:00,2023-01-27 14:00:00
+R008,7,2,Poor quality,Item broke after 2 days,2023-01-28 10:15:00,2023-01-28 11:00:00
+R009,8,4,Good value,,2023-01-30 15:45:00,
+R010,9,5,Recommended,Great product definitely recommend,2023-02-02 09:30:00,2023-02-02 10:00:00
+R011,10,5,Worth the price,High quality furniture,2023-02-04 14:20:00,2023-02-04 15:00:00
+R012,11,3,Decent,,01/31/2023 12:00:00,02/01/2023 13:00:00
+R013,11,2,Bad experience,Poor customer service,2023-02-01 10:00:00,2023-02-01 11:00:00
+R014,13,5,Perfect purchase,Exactly what I wanted,2023-02-05 16:45:00,2023-02-05 17:30:00
+R015,14,4,Good quality,Satisfied with order,2023-02-08 11:20:00,2023-02-08 12:00:00

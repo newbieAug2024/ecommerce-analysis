@@ -1,0 +1,24 @@
+customer_id,customer_unique_id,customer_zip_code_prefix,customer_city,customer_state
+101,cust_001,12345,sao paulo,SP
+102,cust_002,23456,rio de janeiro,RJ
+103,cust_003,34567,,MG
+104,cust_004,45678,belo horizonte,MG
+104,cust_004_dup,45678,BELO HORIZONTE,MG
+105,cust_005,56789,brasilia,DF
+106,cust_006,67890,,SP
+107,cust_007,78901,santos,SP
+108,cust_008,89012,sao paulo,SP
+108,cust_008b,89012,SAO PAULO,SP
+109,cust_009,90123,curitiba,PR
+110,cust_010,01234,salvador,BA
+111,cust_011,11235,fortaleza,CE
+111,cust_011_alt,11235,fortaleza,CE
+112,cust_012,23456,recife,PE
+113,cust_013,34567,manaus,AM
+114,cust_014,45678,,RS
+115,cust_015,56789,porto alegre,RS
+116,cust_016,67890,campinas,SP
+117,cust_017,78901,sorocaba,SP
+118,cust_018,89012, sao paulo ,SP
+119,cust_019,90123,ribeirão preto,SP
+120,cust_020,01234,goiania,GO
